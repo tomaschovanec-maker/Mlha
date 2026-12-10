@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MLHA – české parfémy</title>
+  <meta name="description" content="MLHA vyrábí parfémy v malých dávkách v Brně. Vyberte si vůni, objevte ji ve vzorcích a nechte si poradit.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <a class="logo" href="#top">Mlha</a>
+  <nav class="nav" id="nav">
+    <a href="#parfemy">Vůně</a>
+    <a href="#finder">Poradce</a>
+    <a href="#cenik">Ceník</a>
+    <a href="#o-nas">O nás</a>
+    <a href="#kontakt">Kontakt</a>
+  </nav>
+  <div class="header-actions">
+    <span class="cart-pill" aria-live="polite">Košík <b id="cart-count">0</b></span>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Vůně, která se <em>nevnucuje.</em></h1>
+      <p class="lead">Parfémy z Brna vyráběné v malých dávkách. Žádné syntetické „bomby“, jen čisté kompozice, které na kůži rostou celý den.</p>
+      <div class="hero-actions">
+        <a class="btn btn-solid" href="#parfemy">Objevit vůně</a>
+        <a class="btn btn-line" href="#finder">Poradíme s výběrem</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img class="photo hero-photo" src="https://images.unsplash.com/photo-1680607621633-164ca52ed65b?auto=format&fit=crop&w=1600&q=85" alt="Minimalistická fotografie parfému ve světlém prostředí" fetchpriority="high">
+      <span class="photo-caption">MLHA · vůně, které zůstávají</span>
+    </div>
+  </section>
+
+  <section class="strip" aria-label="Naše přísliby">
+    <p>Do 24 hodin odesíláme</p>
+    <p>Vzorky 3 ml zdarma k objednávce</p>
+    <p>Vrácení do 30 dní i po rozstříknutí</p>
+    <p>Bez zvířecích testů</p>
+  </section>
+
+  <section class="section" id="parfemy">
+    <h2>Čtyři vůně</h2>
+    <div class="showcase" id="showcase">
+      <div class="showcase-visual">
+        <img class="photo showcase-photo" id="sc-photo" src="https://images.unsplash.com/photo-1680607621633-164ca52ed65b?auto=format&fit=crop&w=1400&q=85" alt="Parfém Mrazivý dech – produktová fotografie" loading="lazy">
+        <span class="photo-caption" id="sc-photo-caption">MLHA · Mrazivý dech</span>
+      </div>
+
+      <div class="showcase-info">
+        <div class="scent-tabs" role="tablist" aria-label="Výběr vůně" id="scent-tabs"></div>
+        <h3 id="sc-name"></h3>
+        <p id="sc-desc"></p>
+
+        <dl class="notes">
+          <div><dt>Hlava</dt><dd id="sc-top"></dd></div>
+          <div><dt>Srdce</dt><dd id="sc-heart"></dd></div>
+          <div><dt>Základ</dt><dd id="sc-base"></dd></div>
+        </dl>
+
+        <fieldset class="sizes">
+          <legend>Velikost</legend>
+          <div id="size-options"></div>
+        </fieldset>
+
+        <div class="buy">
+          <span class="buy-price" id="sc-price"></span>
+          <button class="btn btn-solid" id="add-cart">Přidat do košíku</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section finder" id="finder">
+    <h2>Najdi svou vůni</h2>
+    <p class="section-lead">Tři otázky a víte, od které začít.</p>
+    <div class="finder-box" id="finder-box">
+      <div id="finder-step"></div>
+      <div class="finder-result" id="finder-result" hidden></div>
+    </div>
+  </section>
+
+  <section class="section" id="cenik">
+    <h2>Ceník</h2>
+    <p class="section-lead">Ceny jsou včetně DPH. Každé balení obsahuje dárkovou krabičku.</p>
+    <div class="table-wrap">
+      <table class="price-table" id="price-table"></table>
+    </div>
+    <div class="extras">
+      <div><h3>Sada vzorků</h3><p>Všechny čtyři vůně po 3 ml. Cena se vám odečte při první objednávce plného flakonu.</p><b>290 Kč</b></div>
+      <div><h3>Dárkový poukaz</h3><p>Hodnota 500 až 5 000 Kč, platnost dva roky. Posíláme e-mailem nebo v krabičce.</p><b>od 500 Kč</b></div>
+      <div><h3>Rytí věnování</h3><p>Na flakon o objemu 50 a 100 ml vyryjeme jméno nebo datum.</p><b>150 Kč</b></div>
+    </div>
+  </section>
+
+  <section class="section about" id="o-nas">
+    <div class="about-grid">
+      <div class="about-copy">
+        <h2>O značce Mlha</h2>
+        <p>Mlha vznikla v roce 2019 v brněnském ateliéru parfémářky Lucie Marešové. Chtěla vůně, které se nedají na první nádech zařadit a které si každý ponese trochu jinak.</p>
+        <p>Parfémy míchá ručně v dávkách po 300 flaconech. Používáme alkohol z cukrové řepy, esenciální oleje z udržitelných zdrojů a recyklované sklo.</p>
+      </div>
+      <div class="about-photo-wrap">
+        <img class="photo about-photo" src="https://images.unsplash.com/photo-1654524437221-2903a6cdb371?auto=format&fit=crop&w=1200&q=85" alt="Dva flakony parfému naaranžované jako produktová fotografie" loading="lazy">
+        <span class="photo-caption">Vůně tvořené s citem pro detail</span>
+      </div>
+      <ul class="facts">
+        <li><b>18 %</b> koncentrace parfémového oleje</li>
+        <li><b>300</b> flakonů v jedné dávce</li>
+        <li><b>100 %</b> recyklované sklo</li>
+        <li><b>6 let</b> od prvního flakonu</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="informace">
+    <h2>Doprava a časté otázky</h2>
+    <div class="faq">
+      <details><summary>Kolik stojí doprava a jak dlouho trvá?</summary><p>Zásilkovna 49 Kč, PPL kurýr 99 Kč. Nad 1 500 Kč je doprava zdarma. Odesíláme do 24 hodin, doručení trvá obvykle 1 až 2 dny.</p></details>
+      <details><summary>Jak vybrat vůni bez čichání?</summary><p>Vyzkoušejte našeho poradce výše, nebo si objednejte sadu vzorků. Vůně na kůži voní jinak než ve flakonu, proto doporučujeme nosit vzorek aspoň den.</p></details>
+      <details><summary>Jak dlouho vůně vydrží?</summary><p>Při koncentraci 18 % obvykle 6 až 9 hodin. Nejdéle drží Zlatý soumrak, nejlehčí je Mrazivý dech.</p></details>
+      <details><summary>Můžu vrátit otevřený flakon?</summary><p>Ano, do 30 dnů vrátíme peníze, i když je flakon načatý. Chceme, abyste byli spokojení.</p></details>
+      <details><summary>Jak parfém skladovat?</summary><p>V krabičce, mimo přímé slunce a teplo. Ideální je pokojová teplota, koupelna se nehodí.</p></details>
+    </div>
+  </section>
+
+  <section class="section contact" id="kontakt">
+    <h2>Kontakt</h2>
+    <div class="contact-grid">
+      <div>
+        <h3>Ateliér a showroom</h3>
+        <address>Mlha Parfums s.r.o.<br>Údolní 45<br>602 00 Brno</address>
+        <p>Út–Pá 11:00–18:00<br>So 10:00–15:00</p>
+        <h3>Spojte se s námi</h3>
+        <p><a href="mailto:ahoj@mlha.example">ahoj@mlha.example</a><br><a href="tel:+420541123456">+420 541 123 456</a></p>
+      </div>
+      <form class="contact-form" id="contact-form" novalidate>
+        <label for="c-name">Jméno</label>
+        <input id="c-name" name="name" type="text" autocomplete="name">
+        <span class="error" data-for="name"></span>
+        <label for="c-email">E-mail</label>
+        <input id="c-email" name="email" type="email" autocomplete="email">
+        <span class="error" data-for="email"></span>
+        <label for="c-msg">Zpráva</label>
+        <textarea id="c-msg" name="message" rows="4"></textarea>
+        <span class="error" data-for="message"></span>
+        <button class="btn btn-solid" type="submit">Odeslat zprávu</button>
+        <p class="form-msg" id="c-status" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p class="logo">Mlha</p>
+  <p>© <span id="year">2026</span> Mlha Parfums s.r.o. · IČO 11223344</p>
+  <p><a href="#">Obchodní podmínky</a> <a href="#">Soukromí</a></p>
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
